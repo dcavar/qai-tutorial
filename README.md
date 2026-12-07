@@ -17,6 +17,9 @@
 ## Documentation
 
 
+## Links
+
+- [CBIRD] - [Complex Bidirectional Inducer for Representation Dynamics]
 
 
 
@@ -25,3 +28,5 @@
 [Damir Cavar]: https://damir.cavar.me/ "Damir Cavar"
 [Quantum AI Lab]: https://quantum-computing-lab.org/ "Quantum AI Lab"
 [IEEE QAI'26]: https://attend.ieee.org/qai-2026/ "IEEE QAI'26"
+[CBIRD]: https://quantum-computing-lab.org/cbird "CBIRD: Complex Bidirectional Inducer for Representation Dynamics"
+[Complex Bidirectional Inducer for Representation Dynamics]: https://quantum-computing-lab.org/cbird "CBIRD: Complex Bidirectional Inducer for Representation Dynamics"
