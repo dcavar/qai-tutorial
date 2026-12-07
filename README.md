@@ -1,6 +1,6 @@
 # Tutorial VI: Quantum Computing with AI Embeddings and Training of Hybrid Classical/Quantum AI Models (MLMs and LLMs)
 
-(C) 2026 by [Damir Cavar], Daniel Quigley and Samuel Miller (Indiana University, USA, [Quantum AI Lab])
+(C) 2026 by [Damir Cavar], [Daniel Quigley], and [Samuel Miller] (Indiana University, USA, [Quantum AI Lab])
 
 [IEEE QAI'26] in Nottingham, UK
 
